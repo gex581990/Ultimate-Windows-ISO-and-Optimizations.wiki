@@ -19,4 +19,7 @@ Download this whole repository by clicking on the green code button and choosing
 ## Creating the ISO
 First install Ntlite, when it opens click on Add and choose ISO image then point to the Windows ISO you downloaded. Then mount/load the version of Windows you plan on using (usually Home or Pro). Now import my preset and load it. You can go through and make changes if you are an advanced user but beware there is plenty of things that can break Windows or break something you don't intend to. I recommend just jumping straight to Post Setup. Now add the template "Disable Hibernate" and add the zip file of this repository (otherwise you gotta use  Internet Explorer or Edge to download it). Now create the iso. When it's complete open it like a zip file to see it's contents. Open the "sources" folder and copy over the appraiserres.dll from this repository and replace the old one which then bypasses requirements. If you don't and if your system doesn't meet the requirements you will be stuck in a loop and other methods to bypass requirements won't work.
 
+## Putting Windows ISO on USB Drive
+Open Rufus and make sure your USB drive is the device chosen. There are other features and settings on Rufus but they aren't necessary in this case so leave them as is. Now select the ISO you just created and click start and Rufus will then put the ISO on the drive.
+
 Now you a ready to go to Step 2 Installing Windows.
