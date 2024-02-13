@@ -7,7 +7,7 @@
 
 [The appraiserres.dll](https://github.com/gex581990/Windows-Optimizations/tree/main/Put%20this%20in%20Windows%2011%20iso%20Source%20folder)-This is an empty dll file meant to replace the one inside a Windows 11 ISO in the Sources folder. This is the newest way to bypass the ridiculous requirements for Windows 11 since Microsoft has mitigated other methods.
 
-Rufus- program to put Windows ISO's onto a usb drive. Open up powershell and paste this in it to install it.
+`Rufus`- program to put Windows ISO's onto a usb drive. Open up powershell and paste this in it to install it.
 ```
 winget install -e --id Rufus.Rufus
 ```
