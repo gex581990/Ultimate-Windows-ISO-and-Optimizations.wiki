@@ -24,4 +24,4 @@ First you need [NTlite](https://www.ntlite.com/shop), you should have it install
 ## Putting Windows ISO on USB Drive
 Open `Rufus` and make sure your USB drive is the device chosen. There are other features and settings on Rufus but they aren't necessary in this case so leave them as is. Now select the ISO you just created, click start and Rufus will then put the ISO on the drive.
 
-Now you a ready to go to Step 2 Installing Windows.
+Now you a ready to go to [Step 2 Installing Windows](https://github.com/gex581990/Ultimate-Windows-ISO-and-Optimizations/wiki/Step-2:-Installing-Windows-and-Post-Setup).
